@@ -1,20 +1,6 @@
 <h1 align="left">👋 أهلاً! أنا مصطفى — Mostafa</h1>
 <h3 align="left">مطور ويب | مدرّب كاراتيه | مهتم بالـ3D والبلندر</h3>
 
-<p align="left">
-  <a href="#">
-    <img src="https://komarev.com/ghpvc/?username=your-github-username" alt="page views" />
-  </a>
-  <a href="#">
-    <img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fyour-website.example">
-  </a>
-  <a href="#">
-    <img alt="YouTube Channel Views" src="https://img.shields.io/youtube/channel/views/UC_PLACEHOLDER?style=flat&logo=youtube">
-  </a>
-  <a href="#">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/your-github-username?style=flat&logo=github">
-  </a>
-</p>
 
 ---
 
@@ -59,7 +45,6 @@
 
 ### تواصل
 - البريد الإلكتروني: `il.darsh2007@gmail.com`  
-- GitHub: `https://github.com/your-github-username`  
 - إنستجرام/يوتيوب/لينكدإن: ضع الروابط هنا
 
 ---
